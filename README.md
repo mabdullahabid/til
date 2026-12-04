@@ -2,7 +2,7 @@
 
 My Today I Learned (TIL) snippets. Heavily inspired by [simonw](https://github.com/simonw/til).
 
-<!-- count starts -->47<!-- count ends --> TILs so far.
+<!-- count starts -->52<!-- count ends --> TILs so far.
 
 <!-- index starts -->
 ## azure
@@ -45,6 +45,7 @@ My Today I Learned (TIL) snippets. Heavily inspired by [simonw](https://github.c
 * [AI Model Sizing Rule of Thumb](https://github.com/mabdullahabid/til/blob/main/ai/ai-model-sizing-rule-of-thumb.md) - 2026-04-11
 * [Normalize Responses API Content Before Validation](https://github.com/mabdullahabid/til/blob/main/ai/normalize-responses-api-content-before-validation.md) - 2026-09-29
 * [Crawl4AI Pruned Text Needs Quality Gates](https://github.com/mabdullahabid/til/blob/main/ai/crawl4ai-pruned-text-needs-quality-gates.md) - 2026-10-27
+* [Preserve Predictions Separately from Human Decisions](https://github.com/mabdullahabid/til/blob/main/ai/preserve-predictions-separately-from-human-decisions.md) - 2026-12-04
 
 ## shopify
 
@@ -68,6 +69,7 @@ My Today I Learned (TIL) snippets. Heavily inspired by [simonw](https://github.c
 ## devops
 
 * [PR Review Apps Isolation](https://github.com/mabdullahabid/til/blob/main/devops/pr-review-apps-isolation.md) - 2026-04-11
+* [Anchor Environment-Variable Lookups in Make Targets](https://github.com/mabdullahabid/til/blob/main/devops/anchor-env-lookups-in-make-targets.md) - 2026-12-04
 
 ## rancher
 
@@ -98,6 +100,8 @@ My Today I Learned (TIL) snippets. Heavily inspired by [simonw](https://github.c
 * [Repair Unapplied Conflicting Django Migration Leaves Safely](https://github.com/mabdullahabid/til/blob/main/django/repair-unapplied-conflicting-migration-leaves.md) - 2026-10-13
 * [Defer External Side Effects Until the Database Commits](https://github.com/mabdullahabid/til/blob/main/django/defer-external-side-effects-until-database-commit.md) - 2026-10-13
 * [Django `on_commit(..., robust=True)` Contains Best-Effort Callback Failures](https://github.com/mabdullahabid/til/blob/main/django/django-on-commit-robust-prevents-post-commit-request-errors.md) - 2026-10-27
+* [Keep Django Model Labels Query-Free](https://github.com/mabdullahabid/til/blob/main/django/keep-django-str-query-free.md) - 2026-12-04
+* [Refresh a Django Instance After Another Copy Writes It](https://github.com/mabdullahabid/til/blob/main/django/refresh-django-instance-after-another-copy-writes.md) - 2026-12-04
 
 ## playwright
 
@@ -127,6 +131,7 @@ My Today I Learned (TIL) snippets. Heavily inspired by [simonw](https://github.c
 * [dict.get Defaults Only Apply to Missing Keys](https://github.com/mabdullahabid/til/blob/main/python/dict-get-default-only-fires-on-missing-key.md) - 2026-10-04
 * [Circular Time Windows Need Sequence Order](https://github.com/mabdullahabid/til/blob/main/python/circular-time-window-use-first-last-not-min-max.md) - 2026-10-15
 * [Move CPU-Bound Fallbacks Off the Async Event Loop](https://github.com/mabdullahabid/til/blob/main/python/move-cpu-bound-fallbacks-off-the-async-event-loop.md) - 2026-10-27
+* [Serialize message/rfc822 Attachments as Nested Messages](https://github.com/mabdullahabid/til/blob/main/python/serialize-message-rfc822-attachments-as-messages.md) - 2026-12-04
 
 ## testing
 
