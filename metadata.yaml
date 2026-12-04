@@ -1,6 +1,6 @@
 title: Today I Learned
-about: mabdullahabid1/til
-about_url: https://github.com/mabdullahabid1/til
+about: mabdullahabid/til
+about_url: https://github.com/mabdullahabid/til
 plugins:
   datasette-graphql:
     path: /-/graphql
